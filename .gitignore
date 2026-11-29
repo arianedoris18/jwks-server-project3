@@ -1,0 +1,26 @@
+# macOS files
+.DS_Store
+
+# Compiled executable
+jwks-server
+
+# SQLite database files
+totally_not_my_privateKeys.db
+*.db
+*.db-shm
+*.db-wal
+*.db-journal
+
+# Environment variables and sensitive files
+.env
+.env.*
+*.pem
+*.key
+
+# Test coverage
+coverage.out
+coverage.html
+
+# Backup files
+server_backup.go.txt
+server_test_backup.txt
